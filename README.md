@@ -4,7 +4,7 @@ Site institucional de uma cafeteria fictícia, feito com HTML, CSS e JavaScript 
 
 ## Seções
 
-- Início (hero)
+- Início 
 - Cardápio
 - Nossa história
 - Depoimento
