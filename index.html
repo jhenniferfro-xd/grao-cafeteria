@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Grão Cafeteria — cafés especiais, receitas artesanais e um lugar para ficar sem pressa."
+    />
+    <title>Grão Cafeteria</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-inner">
+        <a class="brand" href="#inicio" aria-label="Grão Cafeteria — início">
+          <span class="brand-symbol">
+            <svg viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M8 12c0 6 3 11 8 15 5-4 8-9 8-15-6 1-9 4-8 10 1-6-2-9-8-10Z" />
+              <path d="M16 22V8" />
+            </svg>
+          </span>
+          <span>GRÃO</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navegação principal">
+          <a href="#cardapio">Cardápio</a>
+          <a href="#historia">Nossa história</a>
+          <a href="#visite">Visite-nos</a>
+        </nav>
+
+        <a class="header-cta" href="#visite">
+          Como chegar
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 17 17 7M8 7h9v9" />
+          </svg>
+        </a>
+
+        <button
+          class="menu-button"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+
+      <nav id="mobile-menu" class="mobile-nav" aria-label="Navegação móvel">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#historia">Nossa história</a>
+        <a href="#visite">Visite-nos</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div
+          class="hero-image"
+          role="img"
+          aria-label="Cappuccino e croissant sobre uma mesa de madeira"
+        ></div>
+        <div class="hero-content page-width">
+          <div class="hero-copy">
+            <p class="eyebrow light">Café feito com tempo</p>
+            <h1>
+              Pausa para o<br />
+              <em>que importa.</em>
+            </h1>
+            <p class="hero-description">
+              Cafés especiais, afetos cotidianos e um lugar para ficar sem pressa.
+            </p>
+            <a class="button primary" href="#cardapio">
+              Conheça o cardápio
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 17 17 7M8 7h9v9" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="scroll-hint">
+          <span>Role para descobrir</span>
+          <span class="scroll-circle">↓</span>
+        </div>
+      </section>
+
+      <section id="cardapio" class="menu-section section">
+        <div class="page-width">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Escolhas da casa</p>
+              <h2>Para saborear</h2>
+            </div>
+            <p class="section-intro">
+              Ingredientes honestos, produtores locais e receitas que respeitam o tempo de cada
+              preparo.
+            </p>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="product-visual visual-cappuccino">
+                <span class="product-number">01</span>
+                <svg viewBox="0 0 180 130" aria-hidden="true">
+                  <ellipse cx="84" cy="106" rx="55" ry="9" fill="#5b3524" opacity=".24" />
+                  <path
+                    d="M42 47h87v37a28 28 0 0 1-28 28H70A28 28 0 0 1 42 84V47Z"
+                    fill="#f5e7d5"
+                  />
+                  <path d="M129 60h9a17 17 0 0 1 0 34h-12" stroke="#f5e7d5" stroke-width="9" />
+                  <ellipse cx="85.5" cy="48" rx="43.5" ry="12" fill="#5b3524" />
+                  <path
+                    d="M65 48c10-11 30-11 41 0-11 10-31 10-41 0Z"
+                    stroke="#f5e7d5"
+                    stroke-width="2.5"
+                    fill="none"
+                  />
+                  <path d="M86 39c2 5 2 12 0 18" stroke="#f5e7d5" stroke-width="2" />
+                  <path
+                    d="M68 19c-5 7 4 9 0 16M87 15c-5 8 4 10 0 18M106 19c-5 7 4 9 0 16"
+                    stroke="#f5e7d5"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    opacity=".7"
+                  />
+                </svg>
+              </div>
+              <div class="product-info">
+                <div class="product-title">
+                  <h3>Cappuccino da Casa</h3>
+                  <strong>R$ 16</strong>
+                </div>
+                <p>Espresso, leite cremoso, toque de canela e cacau.</p>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-visual visual-filter">
+                <span class="product-number">02</span>
+                <svg viewBox="0 0 180 130" aria-hidden="true">
+                  <path d="M62 36h58l-8 35H70l-8-35Z" fill="#f5e7d5" />
+                  <path d="M75 71h33v12H75z" fill="#40291f" />
+                  <path d="M83 83h17l6 32H77l6-32Z" fill="#f5e7d5" />
+                  <path d="M72 31h38" stroke="#f5e7d5" stroke-width="5" stroke-linecap="round" />
+                  <path
+                    d="M92 11v17M82 14l5 12M102 14l-5 12"
+                    stroke="#f5e7d5"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    opacity=".75"
+                  />
+                </svg>
+              </div>
+              <div class="product-info">
+                <div class="product-title">
+                  <h3>Coado Especial</h3>
+                  <strong>R$ 14</strong>
+                </div>
+                <p>Grãos brasileiros selecionados, preparados no V60.</p>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-visual visual-croissant">
+                <span class="product-number">03</span>
+                <svg viewBox="0 0 180 130" aria-hidden="true">
+                  <path
+                    d="M35 87c12-40 35-59 55-59s43 19 55 59c-34 23-76 23-110 0Z"
+                    fill="#f3d099"
+                  />
+                  <path
+                    d="M53 76c8-24 22-37 37-37s29 13 37 37"
+                    stroke="#c8874a"
+                    stroke-width="7"
+                    stroke-linecap="round"
+                    fill="none"
+                  />
+                  <path
+                    d="M68 91c4-27 12-47 22-52M112 91c-4-27-12-47-22-52"
+                    stroke="#c8874a"
+                    stroke-width="5"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M33 91c37 11 77 11 114 0"
+                    stroke="#f8e3bd"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <div class="product-info">
+                <div class="product-title">
+                  <h3>Croissant Artesanal</h3>
+                  <strong>R$ 15</strong>
+                </div>
+                <p>Massa folhada amanteigada, assada todas as manhãs.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="historia" class="story-section section">
+        <div class="page-width story-grid">
+          <div class="story-photo-wrap">
+            <div class="story-photo">
+              <img src="images/cafe-hero.png" alt="Ambiente acolhedor da cafeteria Grão" />
+            </div>
+            <div class="since-badge"><span>Desde</span><strong>2018</strong></div>
+          </div>
+
+          <div class="story-copy">
+            <p class="eyebrow">Nossa essência</p>
+            <h2>Um café com <em>jeito de casa.</em></h2>
+            <p>
+              A Grão nasceu do desejo de criar encontros verdadeiros. Selecionamos pequenos lotes de
+              cafés brasileiros e preparamos cada xícara com técnica, cuidado e uma boa dose de
+              afeto.
+            </p>
+            <div class="numbers">
+              <div><strong>12</strong><span>Produtores parceiros</span></div>
+              <div><strong>100%</strong><span>Grãos brasileiros</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonial section">
+        <div class="testimonial-inner">
+          <span class="quote-mark">“</span>
+          <blockquote>
+            “Aqui, o café é excelente. Mas é o tempo que a gente passa que faz querer voltar.”
+          </blockquote>
+          <p>Marina, cliente desde o começo</p>
+        </div>
+      </section>
+
+      <section id="visite" class="visit section">
+        <div class="page-width">
+          <div class="visit-grid">
+            <div>
+              <p class="eyebrow light">Venha tomar um café</p>
+              <h2>Sua mesa está<br /><em>esperando.</em></h2>
+            </div>
+            <div class="visit-details">
+              <div>
+                <span>Endereço</span>
+                <p>CLS 115, BL C<br />Asa Sul, Brasíli/DF</p>
+              </div>
+              <div>
+                <span>Horários</span>
+                <p>Seg–Sex, 8h às 19h<br />Sáb–Dom, 9h às 18h</p>
+              </div>
+              <a
+                class="button outline"
+                href="https://www.google.com/maps/search/cafes+?hl=pt_br&gl=br"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Abrir no mapa
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <footer>
+            <span>© 2025 Grão Cafeteria</span>
+            <div><a href="#">Instagram</a><a href="#">Contato</a></div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
